@@ -1,4 +1,4 @@
-## # Hello, I'm Chisom.
+##  Hello, I'm Chisom.
 
 Cloud & DevOps engineer. I build and automate infrastructure on AWS and i document everything i learn in public.
 
