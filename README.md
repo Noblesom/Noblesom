@@ -6,14 +6,14 @@ Cloud & DevOps engineer. I build and automate infrastructure on AWS and i docume
 - Rebuilding my Linux, networking and Git foundations, then Docker, CI/CD, AWS, Terraform and Kubernetes
 - Turning every lesson into a real project on this GitHub
 
-## Tools I use
+## Tools i am learning and using
 Linux · Bash · Git · AWS (EC2, S3, IAM, VPC) · Terraform · Docker · GitHub Actions · Python
 
 ## Projects
 | Project | What it does | Tools |
 |---|---|---|
 | [bash-scripts-assignment](https://github.com/Noblesom/bash-scripts-assignment) | Scripts that check if files exist and count files in a folder | Bash, Linux |
-| More coming every week | |stay tuned |
+| More coming every week | | |
 
 ## My writing
 I explain cloud and DevOps in plain language on [Medium](https://medium.com/@chisomn092).
